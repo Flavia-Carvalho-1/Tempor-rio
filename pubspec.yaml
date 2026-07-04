@@ -1,0 +1,25 @@
+name: dicas_app
+description: >
+  App de dicas (Cafés, Cervejas, Nações e Produtos) com GetX para rotas e
+  estado, tema claro/escuro (roxo), ordenação genérica via polimorfismo
+  (Ordenador/Decididor) e desfazer/refazer via ValueNotifier.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  get: ^4.6.6
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
